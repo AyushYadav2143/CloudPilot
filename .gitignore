@@ -1,0 +1,16 @@
+# Node.js
+app/node_modules/
+app/.env
+app/coverage/
+app/*.log
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Environment and secrets
+.env
+*.pem
